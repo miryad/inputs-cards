@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T00:00:00Z",
+  "updatedAt": "2026-12-08T00:00:00Z",
   "exchangeRates": {
     "USD": {
       "value": 1,
@@ -8,13 +8,13 @@
       "source": "Identity"
     },
     "EUR": {
-      "value": null,
-      "updatedAt": null,
+      "value": 0.922424,
+      "updatedAt": "2026-12-04T00:00:00Z",
       "source": "Federal Reserve via FRED"
     },
     "CNY": {
-      "value": null,
-      "updatedAt": null,
+      "value": 6.6701,
+      "updatedAt": "2026-12-04T00:00:00Z",
       "source": "Federal Reserve via FRED"
     },
     "RUB": {
@@ -65,19 +65,15 @@
       "source": "U.S. EIA via FRED",
       "sourceUrl": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
       "seriesId": "DCOILBRENTEU",
-      "updatedAt": "2026-12-01T00:00:00Z",
-      "price": 98.28,
+      "updatedAt": "2026-12-08T00:00:00Z",
+      "price": 101.36,
       "currencyPrice": true,
       "changes": {
-        "week": 7.06,
-        "month": -18.2,
-        "year": 53.04
+        "week": 3.13,
+        "month": 3.61,
+        "year": 60.13
       },
       "series": [
-        {
-          "date": "2016-12-08",
-          "value": 51.6
-        },
         {
           "date": "2016-12-09",
           "value": 52.19
@@ -10197,6 +10193,26 @@
         {
           "date": "2026-12-01",
           "value": 98.28
+        },
+        {
+          "date": "2026-12-02",
+          "value": 101.81
+        },
+        {
+          "date": "2026-12-03",
+          "value": 99.52
+        },
+        {
+          "date": "2026-12-04",
+          "value": 96.89
+        },
+        {
+          "date": "2026-12-07",
+          "value": 95.19
+        },
+        {
+          "date": "2026-12-08",
+          "value": 101.36
         }
       ],
       "producers": [],
@@ -11252,19 +11268,15 @@
       "source": "U.S. EIA via FRED",
       "sourceUrl": "https://fred.stlouisfed.org/series/DHHNGSP",
       "seriesId": "DHHNGSP",
-      "updatedAt": "2026-12-01T00:00:00Z",
-      "price": 3.14,
+      "updatedAt": "2026-12-08T00:00:00Z",
+      "price": 3.09,
       "currencyPrice": true,
       "changes": {
-        "week": -4.85,
-        "month": 29.75,
-        "year": -38.19
+        "week": -1.59,
+        "month": 18.85,
+        "year": -40.46
       },
       "series": [
-        {
-          "date": "2016-12-08",
-          "value": 3.68
-        },
         {
           "date": "2016-12-09",
           "value": 3.75
@@ -21276,6 +21288,26 @@
         {
           "date": "2026-12-01",
           "value": 3.14
+        },
+        {
+          "date": "2026-12-02",
+          "value": 3.1
+        },
+        {
+          "date": "2026-12-03",
+          "value": 2.84
+        },
+        {
+          "date": "2026-12-04",
+          "value": 2.54
+        },
+        {
+          "date": "2026-12-07",
+          "value": 2.54
+        },
+        {
+          "date": "2026-12-08",
+          "value": 3.09
         }
       ],
       "producers": [],
