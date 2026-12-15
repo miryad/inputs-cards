@@ -8,13 +8,13 @@
       "source": "Identity"
     },
     "EUR": {
-      "value": 0.922424,
-      "updatedAt": "2026-12-04T00:00:00Z",
+      "value": 0.926784,
+      "updatedAt": "2026-12-11T00:00:00Z",
       "source": "Federal Reserve via FRED"
     },
     "CNY": {
-      "value": 6.6701,
-      "updatedAt": "2026-12-04T00:00:00Z",
+      "value": 6.6808,
+      "updatedAt": "2026-12-11T00:00:00Z",
       "source": "Federal Reserve via FRED"
     },
     "RUB": {
@@ -74,18 +74,6 @@
         "year": 60.13
       },
       "series": [
-        {
-          "date": "2016-12-12",
-          "value": 53.99
-        },
-        {
-          "date": "2016-12-13",
-          "value": 53.28
-        },
-        {
-          "date": "2016-12-14",
-          "value": 53.15
-        },
         {
           "date": "2016-12-15",
           "value": 51.72
@@ -11273,18 +11261,6 @@
         "year": -40.46
       },
       "series": [
-        {
-          "date": "2016-12-12",
-          "value": 3.6
-        },
-        {
-          "date": "2016-12-13",
-          "value": 3.65
-        },
-        {
-          "date": "2016-12-14",
-          "value": 3.55
-        },
         {
           "date": "2016-12-15",
           "value": 3.56
