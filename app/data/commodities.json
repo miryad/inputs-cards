@@ -10256,13 +10256,13 @@
       "source": "World Bank via FRED",
       "sourceUrl": "https://fred.stlouisfed.org/series/PCOPPUSDM",
       "seriesId": "PCOPPUSDM",
-      "updatedAt": "2026-10-01T00:00:00Z",
-      "price": 14507.9736363636,
+      "updatedAt": "2026-11-01T00:00:00Z",
+      "price": 13108.5580952381,
       "currencyPrice": true,
       "changes": {
-        "week": 0.24,
-        "month": 0.24,
-        "year": 35.08
+        "week": -9.65,
+        "month": -9.65,
+        "year": 21.24
       },
       "series": [
         {
@@ -10740,6 +10740,10 @@
         {
           "date": "2026-10-01",
           "value": 14507.9736363636
+        },
+        {
+          "date": "2026-11-01",
+          "value": 13108.5580952381
         }
       ],
       "producers": [],
@@ -10760,13 +10764,13 @@
       "source": "World Bank via FRED",
       "sourceUrl": "https://fred.stlouisfed.org/series/PMAIZMTUSDM",
       "seriesId": "PMAIZMTUSDM",
-      "updatedAt": "2026-10-01T00:00:00Z",
-      "price": 216.923334375,
+      "updatedAt": "2026-11-01T00:00:00Z",
+      "price": 210.2918779762,
       "currencyPrice": true,
       "changes": {
-        "week": -8.44,
-        "month": -8.44,
-        "year": 9.55
+        "week": -3.06,
+        "month": -3.06,
+        "year": 4.28
       },
       "series": [
         {
@@ -11244,6 +11248,10 @@
         {
           "date": "2026-10-01",
           "value": 216.923334375
+        },
+        {
+          "date": "2026-11-01",
+          "value": 210.2918779762
         }
       ],
       "producers": [],
@@ -21320,13 +21328,13 @@
       "source": "World Bank via FRED",
       "sourceUrl": "https://fred.stlouisfed.org/series/PPOILUSDM",
       "seriesId": "PPOILUSDM",
-      "updatedAt": "2026-10-01T00:00:00Z",
-      "price": 1087.3633185446,
+      "updatedAt": "2026-11-01T00:00:00Z",
+      "price": 1013.6358902105,
       "currencyPrice": true,
       "changes": {
-        "week": -4.04,
-        "month": -4.04,
-        "year": 4.73
+        "week": -6.78,
+        "month": -6.78,
+        "year": 3.74
       },
       "series": [
         {
@@ -21804,6 +21812,10 @@
         {
           "date": "2026-10-01",
           "value": 1087.3633185446
+        },
+        {
+          "date": "2026-11-01",
+          "value": 1013.6358902105
         }
       ],
       "producers": [],
@@ -21824,13 +21836,13 @@
       "source": "World Bank via FRED",
       "sourceUrl": "https://fred.stlouisfed.org/series/PROILUSDM",
       "seriesId": "PROILUSDM",
-      "updatedAt": "2026-10-01T00:00:00Z",
-      "price": 1422.6897727273,
+      "updatedAt": "2026-11-01T00:00:00Z",
+      "price": 1531.2902380952,
       "currencyPrice": true,
       "changes": {
-        "week": -0.51,
-        "month": -0.51,
-        "year": 8.56
+        "week": 7.63,
+        "month": 7.63,
+        "year": 20.13
       },
       "series": [
         {
@@ -22308,6 +22320,10 @@
         {
           "date": "2026-10-01",
           "value": 1422.6897727273
+        },
+        {
+          "date": "2026-11-01",
+          "value": 1531.2902380952
         }
       ],
       "producers": [],
@@ -22355,13 +22371,13 @@
       "source": "World Bank via FRED",
       "sourceUrl": "https://fred.stlouisfed.org/series/PSOYBUSDM",
       "seriesId": "PSOYBUSDM",
-      "updatedAt": "2026-10-01T00:00:00Z",
-      "price": 458.8316234249,
+      "updatedAt": "2026-11-01T00:00:00Z",
+      "price": 445.1714794769,
       "currencyPrice": true,
       "changes": {
-        "week": -4.75,
-        "month": -4.75,
-        "year": 23.48
+        "week": -2.98,
+        "month": -2.98,
+        "year": 8.53
       },
       "series": [
         {
@@ -22839,6 +22855,10 @@
         {
           "date": "2026-10-01",
           "value": 458.8316234249
+        },
+        {
+          "date": "2026-11-01",
+          "value": 445.1714794769
         }
       ],
       "producers": [],
@@ -22859,13 +22879,13 @@
       "source": "World Bank via FRED",
       "sourceUrl": "https://fred.stlouisfed.org/series/PSUGAISAUSDM",
       "seriesId": "PSUGAISAUSDM",
-      "updatedAt": "2026-10-01T00:00:00Z",
-      "price": 20.2186363636,
+      "updatedAt": "2026-11-01T00:00:00Z",
+      "price": 18.189047619,
       "currencyPrice": false,
       "changes": {
-        "week": 12.81,
-        "month": 12.81,
-        "year": 29.95
+        "week": -10.04,
+        "month": -10.04,
+        "year": 24.39
       },
       "series": [
         {
@@ -23343,6 +23363,10 @@
         {
           "date": "2026-10-01",
           "value": 20.2186363636
+        },
+        {
+          "date": "2026-11-01",
+          "value": 18.189047619
         }
       ],
       "producers": [],
@@ -23363,13 +23387,13 @@
       "source": "World Bank via FRED",
       "sourceUrl": "https://fred.stlouisfed.org/series/PSUNOUSDM",
       "seriesId": "PSUNOUSDM",
-      "updatedAt": "2026-10-01T00:00:00Z",
-      "price": 1698.9062499545,
+      "updatedAt": "2026-11-01T00:00:00Z",
+      "price": 1725.4831349524,
       "currencyPrice": true,
       "changes": {
-        "week": 1.33,
-        "month": 1.33,
-        "year": 3.38
+        "week": 1.56,
+        "month": 1.56,
+        "year": 4.63
       },
       "series": [
         {
@@ -23847,6 +23871,10 @@
         {
           "date": "2026-10-01",
           "value": 1698.9062499545
+        },
+        {
+          "date": "2026-11-01",
+          "value": 1725.4831349524
         }
       ],
       "producers": [],
@@ -23867,13 +23895,13 @@
       "source": "World Bank via FRED",
       "sourceUrl": "https://fred.stlouisfed.org/series/PNGASEUUSDM",
       "seriesId": "PNGASEUUSDM",
-      "updatedAt": "2026-10-01T00:00:00Z",
-      "price": 28.626,
+      "updatedAt": "2026-11-01T00:00:00Z",
+      "price": 28.425,
       "currencyPrice": true,
       "changes": {
-        "week": 12.29,
-        "month": 12.29,
-        "year": 162.7
+        "week": -0.7,
+        "month": -0.7,
+        "year": 174.51
       },
       "series": [
         {
@@ -24351,6 +24379,10 @@
         {
           "date": "2026-10-01",
           "value": 28.626
+        },
+        {
+          "date": "2026-11-01",
+          "value": 28.425
         }
       ],
       "producers": [],
@@ -24371,13 +24403,13 @@
       "source": "World Bank via FRED",
       "sourceUrl": "https://fred.stlouisfed.org/series/PURANUSDM",
       "seriesId": "PURANUSDM",
-      "updatedAt": "2026-10-01T00:00:00Z",
-      "price": 72.887620785,
+      "updatedAt": "2026-11-01T00:00:00Z",
+      "price": 73.2013867362,
       "currencyPrice": true,
       "changes": {
-        "week": 0.57,
-        "month": 0.57,
-        "year": 13.96
+        "week": 0.43,
+        "month": 0.43,
+        "year": 17.61
       },
       "series": [
         {
@@ -24855,6 +24887,10 @@
         {
           "date": "2026-10-01",
           "value": 72.887620785
+        },
+        {
+          "date": "2026-11-01",
+          "value": 73.2013867362
         }
       ],
       "producers": [],
@@ -24875,13 +24911,13 @@
       "source": "World Bank via FRED",
       "sourceUrl": "https://fred.stlouisfed.org/series/PWHEAMTUSDM",
       "seriesId": "PWHEAMTUSDM",
-      "updatedAt": "2026-10-01T00:00:00Z",
-      "price": 217.4910908317,
+      "updatedAt": "2026-11-01T00:00:00Z",
+      "price": 196.3506125456,
       "currencyPrice": true,
       "changes": {
-        "week": -11.89,
-        "month": -11.89,
-        "year": 38.18
+        "week": -9.72,
+        "month": -9.72,
+        "year": 16.04
       },
       "series": [
         {
@@ -25359,6 +25395,10 @@
         {
           "date": "2026-10-01",
           "value": 217.4910908317
+        },
+        {
+          "date": "2026-11-01",
+          "value": 196.3506125456
         }
       ],
       "producers": [],
