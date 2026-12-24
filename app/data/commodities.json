@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T00:00:00Z",
+  "updatedAt": "2026-12-22T00:00:00Z",
   "exchangeRates": {
     "USD": {
       "value": 1,
@@ -65,19 +65,15 @@
       "source": "U.S. EIA via FRED",
       "sourceUrl": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
       "seriesId": "DCOILBRENTEU",
-      "updatedAt": "2026-12-15T00:00:00Z",
-      "price": 83.33,
+      "updatedAt": "2026-12-22T00:00:00Z",
+      "price": 93.05,
       "currencyPrice": true,
       "changes": {
-        "week": -17.79,
-        "month": -12.44,
-        "year": 35.39
+        "week": 11.66,
+        "month": 0.31,
+        "year": 49.55
       },
       "series": [
-        {
-          "date": "2016-12-23",
-          "value": 53.93
-        },
         {
           "date": "2016-12-28",
           "value": 54.95
@@ -10193,6 +10189,26 @@
         {
           "date": "2026-12-15",
           "value": 83.33
+        },
+        {
+          "date": "2026-12-16",
+          "value": 85.39
+        },
+        {
+          "date": "2026-12-17",
+          "value": 92.59
+        },
+        {
+          "date": "2026-12-18",
+          "value": 90.39
+        },
+        {
+          "date": "2026-12-21",
+          "value": 92.01
+        },
+        {
+          "date": "2026-12-22",
+          "value": 93.05
         }
       ],
       "producers": [],
@@ -11256,19 +11272,15 @@
       "source": "U.S. EIA via FRED",
       "sourceUrl": "https://fred.stlouisfed.org/series/DHHNGSP",
       "seriesId": "DHHNGSP",
-      "updatedAt": "2026-12-15T00:00:00Z",
-      "price": 3.29,
+      "updatedAt": "2026-12-22T00:00:00Z",
+      "price": 2.7,
       "currencyPrice": true,
       "changes": {
-        "week": 6.47,
-        "month": 0.92,
-        "year": -15.64
+        "week": -17.93,
+        "month": -17.93,
+        "year": -26.43
       },
       "series": [
-        {
-          "date": "2016-12-23",
-          "value": 3.6
-        },
         {
           "date": "2016-12-26",
           "value": 3.6
@@ -21276,6 +21288,26 @@
         {
           "date": "2026-12-15",
           "value": 3.29
+        },
+        {
+          "date": "2026-12-16",
+          "value": 3.55
+        },
+        {
+          "date": "2026-12-17",
+          "value": 3.26
+        },
+        {
+          "date": "2026-12-18",
+          "value": 3.22
+        },
+        {
+          "date": "2026-12-21",
+          "value": 2.99
+        },
+        {
+          "date": "2026-12-22",
+          "value": 2.7
         }
       ],
       "producers": [],
